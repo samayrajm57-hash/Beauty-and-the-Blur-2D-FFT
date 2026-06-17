@@ -45,7 +45,7 @@ $$Hybrid(x,y) = \alpha \times L_{dog}(x,y) + \beta \times H_{cat}(x,y)$$
 
 | High-Frequency Input | Low-Frequency Input | Hybrid Output |
 | :---: | :---: | :---: |
-| <img src="inputs/cat_gray.jpg" width="200"/> | <img src="inputs/dog_gray.jpg" width="200"/> | <img src="outputs/hybrid_image.png" width="200"/> |
+| <img src="inputs/cat_gray.jpg" width="200"/> | <img src="inputs/dog_gray.jpg" width="200"/> | <img src="outputs/Hybrid_Output_image.png" width="200"/> |
 | **Cat (Detail)** | **Dog (Shape)** | **Close: Cat / Far: Dog** |
 
 **Observation:** The hybrid image successfully mimics human visual perception. High-frequency details dominate when viewed up close, while low-frequency structural shapes dominate when viewed from a distance or when the image is scaled down.
